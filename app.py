@@ -137,4 +137,3 @@ elif page == "WhatsApp Bot":
     if st.button("Open WhatsApp Bot"):
         webbrowser.open("https://wa.me/911234567890?text=Hello%20Sakhi%20Bot%2C%20I%20need%20career%20guidance")
         st.success("WhatsApp Bot Opened!")
-
